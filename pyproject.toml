@@ -1,0 +1,27 @@
+[project]
+name = "MLOps_course_AGH_lab_07"
+version = "1.0.0"
+requires-python = ">=3.11"
+
+dependencies = [
+    "fastapi",
+    "httpx",
+    "jupyter",
+    "numpy",
+    "onnx",
+    "onnxruntime",
+    "onnxscript",
+    "pandas",
+    "torch",
+    "transformers",
+]
+
+[tool.uv.sources]
+torch = [
+    { index = "pytorch-cu121", marker = "sys_platform == 'linux' or sys_platform == 'win32'" }
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu121"
+url = "https://download.pytorch.org/whl/cu121"
+explicit = true

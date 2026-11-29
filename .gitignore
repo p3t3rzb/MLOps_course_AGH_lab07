@@ -4,3 +4,4 @@ __pycache__/
 *.onnx
 *.onnx.data
 *.pt
+docker/onnx_app/tokenizer.json
